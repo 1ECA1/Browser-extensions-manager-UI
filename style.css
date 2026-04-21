@@ -89,6 +89,8 @@ button:hover {background-color: var(--btn-hover);}
 
 .btn-second {
   display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 
