@@ -56,9 +56,9 @@ filterButtons.forEach(btn => {
             const status = item.getAttribute('data-status');
             
             if (filter === 'all') {
-                item.style.display = 'grid';
+                item.style.display = 'flex';
             } else if (filter === status) {
-                item.style.display = 'grid';
+                item.style.display = 'flex';
             } else {
                 item.style.display = 'none'; 
             }
