@@ -8,6 +8,7 @@ body {
   /* background-image: linear-gradient(180deg, #040918 0%, #091540 100%); */
   min-height: 100vh;
   font-family: 'noto-sans', sans-serif;
+  flex: 1;
 }
 
 :root {
@@ -27,7 +28,7 @@ body.light-mode {
     --body: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
      --bg-content:  hsl(200, 60%, 99%);
     --g-nav: hsl(200, 60%, 99%);
-    --text-color: hsl(226, 11%, 37%)`;
+    --text-color: hsl(226, 11%, 37%);
     --h2-h3: hsl(227, 75%, 14%);
      --btn: hsl(200, 60%, 99%);
     --btn-text: hsl(226, 11%, 37%);
@@ -48,6 +49,7 @@ button:hover {background-color: var(--btn-hover);}
 
 .main-content {
   margin: auto 70px;
+  flex: 1;
 }
 
 .first-nav {
@@ -84,16 +86,18 @@ button:hover {background-color: var(--btn-hover);}
 .second-nav {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 15px;
+  align-items: center;
 }
 
 .btn-second {
   display: flex;
-  justify-content: center;
-  align-items: center;
+  margin-bottom: 20px
+
 }
 
-
+.active{
+  background-color: var(--btn-hover);
+}
 
 
 .btn-second button:hover{
@@ -140,8 +144,8 @@ button:hover {background-color: var(--btn-hover);}
 .letter p {
   color: var(--text-color);
   margin-top: 10px;
-  font-size: 17px;
-  font-weight: 600;
+  font-size: 16px;
+  font-weight: 500;
 }
 .letter {
   display: flex;
@@ -182,36 +186,57 @@ button:hover {background-color: var(--btn-hover);}
   color: var(--text-hover);
 }
 
+.attribution{
+  padding: 30px;
+  gap: 20px;
+  color: var(--text-color);
+  text-decoration: none;
+  
+ flex: 1;
+}
+.attribution a{
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 900;
+}
+
 @media (max-width: 1024px) {
   .sec-main {
-    gap: 10px;
+    gap: 25px;
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 768px) {
   .sec-main {
+    display: grid;
     grid-template-columns: 1fr;
+    width: 100%;
+    gap: 20px;
   }
 
   .first-nav {
     margin-top: 25px;
     width: 100%;
-    padding: 4px;
+    /* padding: 4px; */
   }
   .second-nav {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr;
     width: 100%;
     flex-direction: column;
     justify-content: center;
     align-content: center;
   }
   .btn-second{
-    justify-content: space-around;
-    margin: 20px;
+    justify-content: space-evenly;
+    gap: 40px;
+    padding: 20px;
   }
   .content {
     gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
   }
   .main-content {
     margin: 15px;
