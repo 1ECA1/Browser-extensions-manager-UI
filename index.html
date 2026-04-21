@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Browser extensions manager UI</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <section class="main-content">
+      <div class="first-nav">
+        <div class="logo">
+          <img src="./assets/images/logo.svg" alt="" />
+        </div>
+        <img id="sun" class="sun" src="./assets/images/icon-sun.svg" alt="" />
+      </div>
+
+      <div class="second-nav">
+        <div class="extention">
+          <h2>Extensions List</h2>
+        </div>
+        <div class="btn-second">
+          <button>All</button>
+          <button>Active</button>
+          <button>Inactive</button>
+        </div>
+      </div>
+
+      <div class="sec-main">
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-devlens.svg" alt="" />
+            <div class="letter">
+              <h3>DevLens</h3>
+              <p>
+                Quickly inspect page layouts and visualize element boundaries.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+             
+              class="fa fa-toggle-on "
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-style-spy.svg" alt="" />
+            <div class="letter">
+              <h3>StyleSpys</h3>
+              <p>Instantly analyze and copy CSS from any webpage element.</p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+           <i
+            
+              class="fa fa-toggle-on "
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-speed-boost.svg" alt="" />
+            <div class="letter">
+              <h3>SpeedBoost</h3>
+              <p>
+                Optimizes browser resource usage to accelerate page loading.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+              
+              class="fa fa-toggle-on "
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-devlens.svg" alt="" />
+            <div class="letter">
+              <h3>JSONWizard</h3>
+              <p>
+                Formats, validates, and prettifies JSON responses in-browser.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+         
+              class="fa fa-toggle-on "
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-tab-master-pro.svg" alt="" />
+            <div class="letter">
+              <h3>TabMaster Pro</h3>
+              <p>Organizes browser tabs into groups and sessions.</p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+          
+              class="fa fa-toggle-on"
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-viewport-buddy.svg" alt="" />
+            <div class="letter">
+              <h3>ViewportBuddy</h3>
+              <p>
+                Simulates various screen resolutions directly within the
+                browser.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+             
+              class="fa fa-toggle-on"
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-markup-notes.svg" alt="" />
+            <div class="letter">
+              <h3>Markup Notes</h3>
+              <p>
+                Enables annotation and notes directly onto webpages for
+                collaborative debugging.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+            
+              class="fa fa-toggle-on"
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-grid-guides.svg" alt="" />
+            <div class="letter">
+              <h3>GridGuides</h3>
+              <p>
+                Overlay customizable grids and alignment guides on any webpage.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+             
+              class="fa fa-toggle-on"
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-palette-picker.svg" alt="" />
+            <div class="letter">
+              <h3>Palette Picker</h3>
+              <p>Instantly extracts color palettes from any webpage.</p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+            
+              class="fa fa-toggle-on"
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-grid-guides.svg" alt="" />
+            <div class="letter">
+              <h3>LinkChecker</h3>
+              <p>Scans and highlights broken links on any page.</p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+             
+              class="fa fa-toggle-on"
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-console-plus.svg" alt="" />
+            <div class="letter">
+              <h3>ConsolePlus</h3>
+              <p>
+                Enhanced developer console with advanced filtering and logging.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+            
+              class="fa fa-toggle-on"
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+        <div class="content" data-status="active">
+          <div class="content-1">
+            <img src="./assets/images/logo-dom-snapshot.svg" alt="" />
+            <div class="letter">
+              <h3>DomSnapshot</h3>
+              <p>
+                Capture and export dom structures quickly.
+              </p>
+            </div>
+          </div>
+          <div class="bottom">
+            <button class="del-btn">Remove</button>
+
+            <i
+            
+              class="fa fa-toggle-on"
+              aria-hidden="true"
+              style="cursor: pointer; font-size: 35px"
+            ></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 
+  
+  
+
+
+ 
+ -->
+
+    <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+    <script src="index.js"></script>
+  </body>
+</html>
